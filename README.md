@@ -7,7 +7,7 @@ This repository contains the embedded systems course material, examples, lab she
 ## About the Trainer
 
 - **Name:** Ankush Raj
-- **Role:** Embedded Engineer and Trainer
+- **Role:** Embedded Engineer
 - **Organization:** SOFCON India Pvt. Ltd.
 - **LinkedIn:** [@ankushrajmaheyam](https://www.linkedin.com/in/ankushrajmaheyam/)
 
